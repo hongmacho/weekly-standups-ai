@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>팀 주간 보고 AI 생성기 - 기능 제안</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="mb-12">
+            <h1 class="text-4xl font-bold text-gray-900 mb-4">팀 주간 보고 AI 생성기</h1>
+            <p class="text-xl text-gray-600">기능 제안 및 개선 사항</p>
+        </div>
+
+        <!-- Quick Wins -->
+        <div class="mb-12">
+            <div class="bg-white rounded-lg shadow p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">⚡ Quick Wins (즉시 구현 가능)</h2>
+                <div class="space-y-3">
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>PDF 내보내기</strong> - 보고서를 PDF로 다운로드 기능</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>CSV 내보내기</strong> - 보고서를 CSV로 내보내기</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>보고서 템플릿</strong> - 팀별 맞춤 보고서 템플릿 선택</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>월간 보고서</strong> - 4주 데이터를 모아 월간 보고서 생성</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>다크 모드</strong> - 야간 사용을 위한 다크 테마</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature Enhancements -->
+        <div class="mb-12">
+            <div class="bg-white rounded-lg shadow p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">🚀 기능 고도화</h2>
+                <div class="space-y-3">
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>Slack 통합</strong> - 주간 보고서를 Slack 채널에 자동 발송</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>이메일 알림</strong> - 보고서 완성 및 수정 요청 이메일 자동 발송</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>코멘트 기능</strong> - 보고서에 팀원들이 의견 남길 수 있는 기능</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>버전 관리</strong> - 이전 버전의 보고서 비교 기능</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>고급 분석</strong> - 팀별/개인별 성과 지표 대시보드</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Improvements -->
+        <div class="mb-12">
+            <div class="bg-white rounded-lg shadow p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">⚙️ 기술 개선</h2>
+                <div class="space-y-3">
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>실시간 동기화</strong> - WebSocket을 이용한 팀원 업데이트 실시간 반영</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>PostgreSQL 마이그레이션</strong> - SQLite → PostgreSQL로 프로덕션 준비</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>캐싱 최적화</strong> - Redis 캐싱으로 성능 개선</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>E2E 테스트</strong> - Playwright를 이용한 자동화 테스트</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>Docker 컨테이너화</strong> - Docker/Docker Compose 설정</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Growth Strategy -->
+        <div class="mb-12">
+            <div class="bg-white rounded-lg shadow p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">📈 성장 전략</h2>
+                <div class="space-y-3">
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>다국어 지원</strong> - 영어, 일본어, 중국어 등 다중언어 지원</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>조직 권한 관리</strong> - 역할 기반 접근 제어 (RBAC)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>모바일 앱</strong> - React Native 기반 모바일 앱 개발</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>AI 요약 고도화</strong> - OpenAI API 통합으로 더 나은 자동 요약</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>Google Drive 통합</strong> - 보고서를 Google Drive에 자동 저장</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Monetization -->
+        <div class="mb-12">
+            <div class="bg-white rounded-lg shadow p-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">💰 수익화 전략</h2>
+                <div class="space-y-3">
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>프리미엄 플랜</strong> - 팀 수/월간 보고서 제한 제거 ($9.99/월)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>엔터프라이즈 플랜</strong> - 맞춤 통합, 우선 지원 ($99+/월)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>API 액세스</strong> - 외부 앱 통합용 공개 API ($19.99/월)</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>마켓플레이스</strong> - 써드파티 템플릿/플러그인 판매</span>
+                    </label>
+                    <label class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+                        <input type="checkbox" class="mt-1 w-4 h-4 text-blue-600">
+                        <span class="text-gray-900"><strong>자문 서비스</strong> - 팀 프로세스 최적화 컨설팅</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center text-gray-600 text-sm">
+            <p>기능 제안을 선택하고 저장하여 향후 개발 로드맵에 반영할 수 있습니다.</p>
+        </div>
+    </div>
+</body>
+</html>
