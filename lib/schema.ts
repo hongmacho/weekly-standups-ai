@@ -1,4 +1,4 @@
-import { integer, text, sqliteTable, primaryKey, int } from 'drizzle-orm/sqlite-core';
+import { integer, text, sqliteTable } from 'drizzle-orm/sqlite-core';
 import { sql } from 'drizzle-orm';
 
 // Teams table

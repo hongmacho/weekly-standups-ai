@@ -1,6 +1,5 @@
 import { db } from './db';
 import { teams, members, updates, reports } from './schema';
-import { sql } from 'drizzle-orm';
 
 async function seed() {
   console.log('Seeding database...');

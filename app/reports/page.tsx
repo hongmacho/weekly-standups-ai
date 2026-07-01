@@ -20,7 +20,6 @@ interface Team {
 export default function ReportsPage() {
   const [reports, setReports] = useState<Report[]>([]);
   const [teams, setTeams] = useState<Team[]>([]);
-  const [filteredReports, setFilteredReports] = useState<Report[]>([]);
   const [selectedTeamId, setSelectedTeamId] = useState<number | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [loading, setLoading] = useState(true);
@@ -43,7 +42,6 @@ export default function ReportsPage() {
 
         setReports(reportsData.data || []);
         setTeams(teamsData.data || []);
-        setFilteredReports(reportsData.data || []);
         setError(null);
       } catch (err) {
         setError('데이터를 불러올 수 없습니다');
@@ -56,24 +54,17 @@ export default function ReportsPage() {
     loadData();
   }, []);
 
-  useEffect(() => {
-    let filtered = reports;
-
-    if (selectedTeamId) {
-      filtered = filtered.filter((r) => r.teamId === selectedTeamId);
-    }
-
+  // Filter reports based on selection and search
+  const filtered = reports.filter((r) => {
+    if (selectedTeamId && r.teamId !== selectedTeamId) return false;
     if (searchQuery) {
       const query = searchQuery.toLowerCase();
-      filtered = filtered.filter(
-        (r) =>
-          r.weekOf.includes(query) ||
-          r.summary?.toLowerCase().includes(query)
-      );
+      if (!r.weekOf.includes(query) && !r.summary?.toLowerCase().includes(query)) {
+        return false;
+      }
     }
-
-    setFilteredReports(filtered);
-  }, [selectedTeamId, searchQuery, reports]);
+    return true;
+  });
 
   const getTeamName = (teamId: number) => {
     return teams.find((t) => t.id === teamId)?.name || '팀명 없음';
@@ -144,7 +135,7 @@ export default function ReportsPage() {
 
       {/* Reports List */}
       <div className="bg-white rounded-lg shadow overflow-hidden">
-        {filteredReports.length === 0 ? (
+        {filtered.length === 0 ? (
           <div className="p-8 text-center text-gray-500">
             <p>보고서가 없습니다</p>
             <Link href="/reports/new" className="text-blue-600 hover:text-blue-800">
@@ -171,7 +162,7 @@ export default function ReportsPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-200">
-                {filteredReports.map((report) => (
+                {filtered.map((report) => (
                   <tr
                     key={report.id}
                     className="hover:bg-gray-50 transition cursor-pointer"

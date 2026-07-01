@@ -21,11 +21,18 @@ export default function SettingsPage() {
 
   useEffect(() => {
     // Load settings from localStorage
-    const saved = localStorage.getItem('app-settings');
-    if (saved) {
-      setSettings(JSON.parse(saved));
+    try {
+      const saved = localStorage.getItem('app-settings');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        // eslint-disable-next-line react-hooks/set-state-in-effect
+        setSettings(parsed);
+      }
+    } catch (err) {
+      console.error('Failed to load settings:', err);
+    } finally {
+      setLoading(false);
     }
-    setLoading(false);
   }, []);
 
   const handleSave = () => {

@@ -3,12 +3,6 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 
-interface Team {
-  id: number;
-  name: string;
-  description?: string;
-}
-
 interface Report {
   id: number;
   teamId: number;
@@ -30,7 +24,6 @@ export default function Dashboard() {
     reportsThisWeek: 0,
     participationRate: 0,
   });
-  const [teams, setTeams] = useState<Team[]>([]);
   const [recentReports, setRecentReports] = useState<Report[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -49,7 +42,6 @@ export default function Dashboard() {
         const teamsData = await teamsRes.json();
         const reportsData = await reportsRes.json();
 
-        setTeams(teamsData.data || []);
         setRecentReports((reportsData.data || []).slice(0, 5));
 
         // Calculate stats

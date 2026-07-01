@@ -7,7 +7,19 @@ interface ActionItem {
   dueDate?: string;
 }
 
-function generateSummary(updates: any[], teamMembers: any[]): {
+interface UpdateData {
+  memberId: number;
+  thisWeek?: string | null;
+  nextWeek?: string | null;
+  blockers?: string | null;
+}
+
+interface MemberData {
+  id: number;
+  name: string;
+}
+
+function generateSummary(updates: UpdateData[], teamMembers: MemberData[]): {
   summary: string;
   actionItems: ActionItem[];
 } {
